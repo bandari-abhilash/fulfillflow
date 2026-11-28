@@ -1,0 +1,9 @@
+version: 2
+models:
+  - name: fulfillment_kpis
+    columns:
+      - name: revenue
+        tests: [not_null]
+      - name: order_count
+        tests: [not_null]
+

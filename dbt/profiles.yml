@@ -1,0 +1,8 @@
+fulfillflow:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/fulfillflow.duckdb
+      threads: 2
+

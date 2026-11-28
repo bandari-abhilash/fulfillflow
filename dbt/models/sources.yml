@@ -1,0 +1,26 @@
+version: 2
+sources:
+  - name: gold
+    schema: gold
+    tables:
+      - name: fact_order
+        columns:
+          - name: order_id
+            tests: [not_null, unique]
+          - name: customer_id
+            tests:
+              - not_null
+              - relationships:
+                  to: source('gold', 'dim_customer')
+                  field: customer_id
+          - name: revenue
+            tests: [not_null]
+      - name: dim_customer
+        columns:
+          - name: customer_id
+            tests: [not_null, unique]
+      - name: fact_inventory_snapshot
+        columns:
+          - name: available_quantity
+            tests: [not_null]
+

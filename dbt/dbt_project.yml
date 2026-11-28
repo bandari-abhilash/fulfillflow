@@ -1,0 +1,11 @@
+name: fulfillflow
+version: 1.0.0
+config-version: 2
+profile: fulfillflow
+model-paths: ["models"]
+test-paths: ["tests"]
+clean-targets: ["target"]
+models:
+  fulfillflow:
+    +materialized: view
+
