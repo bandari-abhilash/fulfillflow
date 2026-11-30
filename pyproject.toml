@@ -19,7 +19,7 @@ dependencies = [
 [project.optional-dependencies]
 orchestration = ["dagster==1.9.6", "dagster-webserver==1.9.6"]
 streaming = ["confluent-kafka==2.7.0"]
-dev = ["pytest==8.3.4", "pytest-cov==6.0.0", "ruff==0.8.4", "dbt-core==1.9.1", "dbt-duckdb==1.9.1"]
+dev = ["pytest==8.3.4", "pytest-cov==6.0.0", "ruff==0.8.4", "dbt-core==1.9.1", "dbt-duckdb==1.9.2"]
 
 [project.scripts]
 fulfillflow = "fulfillflow.cli:app"
